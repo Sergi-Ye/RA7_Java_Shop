@@ -8,7 +8,7 @@ import java.util.ArrayList;
 
 public class Shop {
 
-    private Amount cash; //ISSUE 10
+    private Amount cash; //ISSUE  10
     private ArrayList<Product> inventory = new ArrayList<>();
     private ArrayList<Sale> sales = new ArrayList<>();
 
